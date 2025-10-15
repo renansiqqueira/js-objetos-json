@@ -24,7 +24,7 @@ O código é simples e pode ser executado em qualquer ambiente Node.js ou direta
 
 1.  Clone o repositório para sua máquina local.
     ```bash
-    git clone [https://github.com/renansiqqueira/js-objetos-json.git]
+    git clone https://github.com/renansiqqueira/js-objetos-json.git
     ```
 2.  Navegue até a pasta do projeto.
 3.  Execute o arquivo principal (`gerar-relatorios.js`) usando o Node.js:
